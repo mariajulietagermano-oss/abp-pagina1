@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <style>
+    body {
+      background: linear-gradient(180deg, #fff8e1, #ffe0b2);
+      font-family: "Calibri", sans-serif;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .contenedor {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    table {
+      border-collapse: collapse;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+      background-color: white;
+      width: 450px;
+    }
+
+    th {
+      background-color: #f7b267;
+      color: white;
+      font-size: 18px;
+      text-align: left;
+    }
+
+    td,
+    th {
+      border: 1px solid #f1c27d;
+      padding: 12px 16px;
+    }
+
+    tr:nth-child(even) {
+      background-color: #fff3e0;
+    }
+
+    h2 {
+      text-align: center;
+      color: #ff8c00;
+      margin-bottom: 10px;
+    }
+
+    img {
+      display: block;
+      margin: 0 auto;
+    }
+
+    /* 🌸 Nuevo bloque para las imágenes del final */
+    .imagenes {
+      display: flex;
+      justify-content: center; /* centra las imágenes */
+      gap: 30px; /* espacio entre ellas */
+      flex-wrap: wrap; /* si no entra, baja una */
+      margin-top: 30px;
+    }
+
+    .imagenes img {
+      border-radius: 10px; /* bordes redondeados */
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); /* sombra suave */
+      transition: transform 0.3s;
+    }
+
+    .imagenes img:hover {
+      transform: scale(1.03); /* zoom suave al pasar el mouse */
+    }
+
+    /* ✨ opcional: títulos pequeños debajo de las imágenes */
+    .caption {
+      text-align: center;
+      font-size: 18px;
+      color: #a0522d;
+      margin-top: 8px;
+    }
+    .flecha-container {
+  display: flex;
+  justify-content: flex-end; /* la pone a la derecha */
+  margin-top: 20px; /* espacio arriba */
+}
+
+.flecha-container img {
+  transition: transform 0.3s; /* efecto suave al pasar el mouse */
+  cursor: pointer; /* cambia el cursor a la mano */
+}
+
+.flecha-container img:hover {
+  transform: scale(1.1); /* aumenta un poquito al pasar el mouse */
+}
+
+  </style>
+</head>
+
+<body>
+
+  <img src="C:\Users\Juli\Desktop\trabajo abp\images\titulo.png" width="650" height="150" alt="Título Día de Muertos">
+
+  <div class="contenedor">
+    <table>
+      <tr>
+        <th colspan="2">Datos generales</th>
+      </tr>
+      <tr>
+        <th>Aspecto</th>
+        <td>Información</td>
+      </tr>
+      <tr>
+        <th>Nombre del festejo</th>
+        <td>Día de Muertos</td>
+      </tr>
+      <tr>
+        <th>Fecha de celebración</th>
+        <td>1 y 2 de noviembre</td>
+      </tr>
+      <tr>
+        <th>Origen</th>
+        <td>Tradición mexicana con raíces indígenas y católicas</td>
+      </tr>
+      <tr>
+        <th>Objetivo</th>
+        <td>Honrar y recordar a los seres queridos que han fallecido</td>
+      </tr>
+      <tr>
+        <th>Símbolos principales</th>
+        <td>Calaveras, velas, flores de cempasúchil, ofrendas, pan de muerto</td>
+      </tr>
+      <tr>
+        <th>Colores típicos</th>
+        <td>Naranja, morado, blanco, rosa y negro</td>
+      </tr>
+      <tr>
+        <th>Lugar principal de celebración</th>
+        <td>México (aunque se celebra también en otros países)</td>
+      </tr>
+    </table>
+
+    <table>
+      <tr>
+        <th colspan="2">Elementos del altar</th>
+      </tr>
+      <tr>
+        <th>Elemento</th>
+        <td>Significado</td>
+      </tr>
+      <tr>
+        <th>Fotografía del difunto</th>
+        <td>Representa a la persona que se honra</td>
+      </tr>
+      <tr>
+        <th>Velas</th>
+        <td>Guían el alma hacia el altar con su luz</td>
+      </tr>
+      <tr>
+        <th>Flor de cempasúchil</th>
+        <td>Su color y aroma atraen a los espíritus</td>
+      </tr>
+      <tr>
+        <th>Comida y bebida</th>
+        <td>Ofrendas para que las almas disfruten su regreso</td>
+      </tr>
+      <tr>
+        <th>Pan de muerto</th>
+        <td>Representa el ciclo de la vida y la muerte</td>
+      </tr>
+      <tr>
+        <th>Calaveras de azúcar</th>
+        <td>Recuerdan que la muerte es parte natural de la vida</td>
+      </tr>
+      <tr>
+        <th>Agua</th>
+        <td>Refresca el alma después de su largo viaje</td>
+      </tr>
+      <tr>
+        <th>Papel picado</th>
+        <td>Representa el aire y la fragilidad de la vida</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- 💐 imágenes finales una al lado de la otra -->
+  <div class="imagenes">
+    <div>
+      <img src="C:\Users\Juli\Desktop\trabajo abp\images\fiesta.jpg" width="600" height="400" alt="Fiesta Día de Muertos">
+      <div class="caption">Celebración del Día de Muertos</div>
+    </div>
+
+    <div>
+      <img src="C:\Users\Juli\Desktop\trabajo abp\images\ofrendas.jpg" width="600" height="400" alt="Ofrenda Día de Muertos">
+      <div class="caption">Ofrenda tradicional con velas y flores</div>
+    </div>
+  </div> <!-- Cierra el div .imagenes -->
+
+  <!-- Flecha para ir a la página de fiesta -->
+  <div class="flecha-container">
+    <a href="fiesta.html">
+      <img src="C:\Users\Juli\Desktop\trabajo abp\images\flechad.png" width="100" height="100" alt="Ir a la página de fiesta">
+    </a>
+  </div>
+
+</body>
+
+</html>
